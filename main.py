@@ -1,7 +1,9 @@
 nome = "Celine"
-curso = "Análise e Desenvolvimento de Sistemas"
+cidade = "Belo Horizonte"
+linguagem = "Python"
+objetivo = "Conseguir meu primeiro estágio em TI"
 
-print("Olá, mundo!")
 print(nome)
-print(curso)
-print("Estou aprendendo Python!")
+print(cidade)
+print(linguagem)
+print(objetivo)
